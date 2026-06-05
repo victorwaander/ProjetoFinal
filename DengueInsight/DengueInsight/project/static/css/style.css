@@ -1,0 +1,144 @@
+﻿:root {
+  --bg-page: #f3f6fb;
+  --card-bg: #ffffff;
+  --text-main: #16304f;
+  --text-soft: #53708f;
+  --primary: #1266d6;
+  --primary-dark: #0d4ca0;
+  --danger: #bd2d2d;
+  --shadow: 0 12px 28px rgba(16, 46, 83, 0.08);
+}
+
+body {
+  background: radial-gradient(circle at 10% 10%, #e8f1ff 0%, #f3f6fb 45%, #eef3f8 100%);
+  color: var(--text-main);
+  min-height: 100vh;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0f5ab8 0%, #1f86d6 50%, #15b8bc 100%);
+  color: #fff;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+
+.hero h1 {
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+.text-light-opacity {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.chip {
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 0.5rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.86rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.dashboard-card {
+  border: 0;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  background: var(--card-bg);
+}
+
+.dashboard-card .card-header {
+  background: transparent;
+  border-bottom: 1px solid #edf1f7;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.metric-card {
+  background: linear-gradient(165deg, #ffffff 0%, #f7fbff 100%);
+  border-radius: 14px;
+  border: 1px solid #e9eef7;
+  padding: 1rem 1rem 0.8rem;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  height: 100%;
+}
+
+.metric-card p {
+  margin-bottom: 0.35rem;
+  color: var(--text-soft);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.metric-card h4 {
+  margin-bottom: 0;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--text-main);
+}
+
+.chart-wrap {
+  min-height: 320px;
+  position: relative;
+}
+
+.chart-wrap canvas {
+  width: 100% !important;
+  height: 300px !important;
+}
+
+.empty-data {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-soft);
+  font-weight: 600;
+  text-align: center;
+  padding: 1rem;
+}
+
+.loading-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(7, 25, 48, 0.45);
+  backdrop-filter: blur(3px);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.table thead th {
+  background: #f7fafe;
+  color: #385674;
+  font-size: 0.84rem;
+  white-space: nowrap;
+}
+
+.table tbody td {
+  font-size: 0.88rem;
+}
+
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+@media (max-width: 991.98px) {
+  .chart-wrap {
+    min-height: 280px;
+  }
+
+  .chart-wrap canvas {
+    height: 260px !important;
+  }
+}
